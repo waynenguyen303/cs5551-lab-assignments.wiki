@@ -14,5 +14,6 @@ Once logged in, the user is transitioned to the home page where they can use a m
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab2%20Screenshots/Screenshot%20(27).png) 
 
 For the home page, We are asked to have Google map show the traffic layer of the users geo-location.  The user can then enter an address in the search bar and the search bar will have an auto completion tool to help the user.
+As for the main page, we are asked to show the many tools and features that angular and bootstrap can do to make the page easier to read, entertain and more intuitive to use.
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab2%20Screenshots/Screenshot%20(31).png)
   
