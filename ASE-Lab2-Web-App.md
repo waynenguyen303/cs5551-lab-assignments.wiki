@@ -9,3 +9,6 @@ On the Login page and Register page, angular and bootstrap are used to create a 
 
 For this web application, the user must register first and their data is stored into the local storage for the user to login.  This is not a good practice for security reasons, but for our purposes it shows we can store many useful data about the user and retrieving the data.
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab2%20Screenshots/Screenshot%20(30).png) 
+
+Once logged in, the user is transitioned to the home page where they can use a map by google maps.  Only on this page can the user click to the main page.
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab2%20Screenshots/Screenshot%20(27).png) 
