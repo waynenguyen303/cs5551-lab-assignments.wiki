@@ -6,3 +6,6 @@ The first page is a simple login page that has 2 buttons for login and register
 
 On the Login page and Register page, angular and bootstrap are used to create a more intuitive and natural flowing web application.  Input fields are red until the user enters a qualified response of that field type.
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab2%20Screenshots/Screenshot%20(29).png)   
+
+For this web application, the user must register first and their data is stored into the local storage for the user to login.  This is not a good practice for security reasons, but for our purposes it shows we can store many useful data about the user and retrieving the data.
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab2%20Screenshots/Screenshot%20(30).png) 
