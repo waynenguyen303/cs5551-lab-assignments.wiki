@@ -12,3 +12,7 @@ For this web application, the user must register first and their data is stored 
 
 Once logged in, the user is transitioned to the home page where they can use a map by google maps.  Only on this page can the user click to the main page.
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab2%20Screenshots/Screenshot%20(27).png) 
+
+For the home page, We are asked to have Google map show the traffic layer of the users geo-location.  The user can then enter an address in the search bar and the search bar will have an auto completion tool to help the user.
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab2%20Screenshots/Screenshot%20(31).png)
+  
