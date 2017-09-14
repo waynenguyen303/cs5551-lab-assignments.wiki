@@ -2,7 +2,8 @@ ASE-Lab3 A web application with OAuth Login and a mashup of YouTube data to tran
 
 Part 1. OAuth Login and Registration.
 
-To complete this feature, I first made a simple wire-frame for the login page and the registration page.  A simple navigation bar is present on all the pages to tell users that they are logged in or not and links to other services. Angularjs is used or some controls and bootstrap for some styling notifications
+To complete this feature, I first made a simple wire-frame for the login page and the registration page.  A simple navigation bar is present on all the pages to tell users that they are logged in or not and links to other services. Angularjs is used or some controls and bootstrap for some styling notifications.
+
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshotwireframe3.2.png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshotw.png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshotw.png)
@@ -20,6 +21,7 @@ Part 2. YouTube search and Translation of the user's entered keyword.
 
 Only when logged in, the web application goes into its home page.  Again a wire-frame and implementation of the page is first made with intuitive UI/UX.  
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(37).png)
+On this page, users will enter keywords into the search bar.  There is no submit button since this application will return back data instantly.  
   
 
 
