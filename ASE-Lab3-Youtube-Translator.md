@@ -6,3 +6,11 @@ To complete this feature, I first made a simple wire-frame for the login page an
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshotw.png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshotw.png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(34).png)
+The above first 3 pictures are the wire-frames and the last above picture is the implementation of the login and registration pages in the web applicaiton.
+
+
+Once the login and registration pages are made, we then need API/client-ID keys from a variety of sources to use their services. In our case, Google Apis are used for login and YouTube Data, Yandex for translation, and Facebook for login also.
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(35).png)
+
+
+ 
