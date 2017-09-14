@@ -19,7 +19,7 @@ The above pic on the left shows the users Facebook name and image, while on the 
 Part 2. YouTube search and Translation of the user's entered keyword.
 
 Only when logged in, the web application goes into its home page.  Again a wire-frame and implementation of the page is first made with intuitive UI/UX.  
-
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(37).png)
   
 
 
