@@ -24,6 +24,14 @@ Only when logged in, the web application goes into its home page.  Again a wire-
 On this page, users will enter keywords into the search bar.  There is no submit button since this application will return back data instantly.  The above picture shows the results of 'ball' in English and Japanese.  
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(40).png)
 The above picture shows more results in different languages for the Keyword and any translatable words in the YouTube title and description. Also on the right, a drop down menu to pick the language is shown.
+
+For this home page, I again used Google's Api to get the video information then used Yandex Api to translate any useful text and then displayed the information back to the user. Hopefully in an intuitive way.
+
+Lastly, for the picture below the user can click the log-out button on the navigation bar or the Login link on the bottom of the home page to either log out or return back to the login page.
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(41).png) 
+
+
+Source code for ASE_Lab3: https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/AdvSoft_Lab3
   
 
 
