@@ -11,6 +11,8 @@ The above first 3 pictures are the wire-frames and the last above picture is the
 
 Once the login and registration pages are made, we then need API/client-ID keys from a variety of sources to use their services. In our case, Google Apis are used for login and YouTube Data, Yandex for translation, and Facebook for login also.
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(35).png)
+With these OAuth Apis Users can quickly login with their registered to info from Google or Facebook.  Users can also register manually for this web application.  User's information is then saved locally.  This is used for display in the navigation bar.
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(36).png) 
 
 
  
