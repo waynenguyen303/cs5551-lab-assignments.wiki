@@ -21,7 +21,8 @@ Part 2. YouTube search and Translation of the user's entered keyword.
 
 Only when logged in, the web application goes into its home page.  Again a wire-frame and implementation of the page is first made with intuitive UI/UX.  
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(37).png)
-On this page, users will enter keywords into the search bar.  There is no submit button since this application will return back data instantly.  
+On this page, users will enter keywords into the search bar.  There is no submit button since this application will return back data instantly.  The above picture shows the results of 'ball' in English and Japanese.  
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE%20Lab3%20Screenshots/Screenshot%20(40).png)
   
 
 
