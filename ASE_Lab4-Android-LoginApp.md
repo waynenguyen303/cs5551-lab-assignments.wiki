@@ -13,6 +13,7 @@ The above two screenshots shows the login page when the application is launched 
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(23).png)
 The above two screenshots shows the user some good UI/UX features of the application.  For the register page, it will give a notice and highlight red the unapproved input field.  The login page will warn the user of an invalid sign in or needs to register. 
 
-
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(17).png)
+The above screenshot shows the user a notice that they have successfully registered and turns back to the login page for the user to login. 
 
 Source Code URL: https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/ASElab4
