@@ -16,8 +16,7 @@ The above two screenshots shows the user some good UI/UX features of the applica
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(17).png)
 The above screenshot shows the user a notice that they have successfully registered and turns back to the login page for the user to login. 
 
-
-![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(18).png)
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(22).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(19).png)
 
 Source Code URL: https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/ASElab4
