@@ -7,8 +7,11 @@ For the first part of this application, a login page and registration page is ma
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(14).png)  
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(15).png)
 The above two screenshots shows the login page when the application is launched and the Registration page when the register button is clicked.
+
+
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(16).png)  
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(23).png)
+The above two screenshots shows the user some good UI/UX features of the application.  For the register page, it will give a notice and highlight red the unapproved input field.  The login page will warn the user of an invalid sign in or needs to register. 
 
 
 
