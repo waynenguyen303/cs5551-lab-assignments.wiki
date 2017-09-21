@@ -1,9 +1,11 @@
 
 ASE Lab4: Simple Android Application with OAuth login and Registration
 
-1. Android Login and Registration
+1. Android OAuth Login and Registration
 
-For the first part of this application, a login page and registration page   
+For the first part of this application, a login page and registration page is made using Android Studio and its various packages.  
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(14).png)  
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab4%20ScreenShots/Screenshot%20(15).png)
 
 
 Source Code URL: https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/ASElab4
