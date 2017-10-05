@@ -6,5 +6,5 @@ ASE Lab6-
 
 When creating an ionic application, one can make the application run on many platforms.  The above two pictures shows the Mashup application running on a web browser and an android emulator. 
 
-
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab6%20ScreenShots/Screenshot%20(25).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab6%20ScreenShots/Screenshot%20(32).png)
