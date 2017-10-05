@@ -22,4 +22,7 @@ For the Mashup application, I used a Google Api for Googles knowledge search gra
 For the second part of the mashup, I used PixaBay Api to search for images of the results given by Google knowledge search.  For each search result, you just have to click on it and the first 5 pictures for those results will be displayed.  Some results will not have images because PixaBay might not have any images in its database of the topic. 
 
 
+
+2.Testing
+
   SOURCE CODE URL:https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/AdvsoftLab6
