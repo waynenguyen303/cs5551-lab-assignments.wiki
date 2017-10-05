@@ -13,7 +13,7 @@ When creating an ionic application, one can make the application run on many pla
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab6%20ScreenShots/Screenshot%20(25).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab6%20ScreenShots/Screenshot%20(32).png)
 
-For the Mashup application, I used a Google Api for Googles knowledge search graph for the first part of the mashup. This is not Google's normal search engine as it tries to have the widest search fit for the keyword entered. Topics vs websites search algorithm? The above two pictures show the top 5 results for "flower" and "ball" respectively.  The results are far wider than a typical google search. As you can see, using ionic is great for multi-platform applications but there is a layout issue of the html elements.
+For the Mashup application, I used a Google Api for Googles knowledge search graph for the first part of the mashup. This is not Google's normal search engine as it tries to have the widest search fit for the keyword entered. Topics vs websites search algorithm? The above two pictures show the top 5 results for "flower" and "ball" respectively.  The results are far wider than a typical google search. As you can see, using ionic is great for multi-platform applications but there is a layout issue of the html elements between platforms.
 
 
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab6%20ScreenShots/Screenshot%20(26).png)
