@@ -24,5 +24,6 @@ For the second part of the mashup, I used PixaBay Api to search for images of th
 
 
 2.Testing
+Installed Karma and Jasmine.
 
   SOURCE CODE URL:https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/AdvsoftLab6
