@@ -2,7 +2,7 @@ ASE Lab7
 
 1. Integration of Cordova plugins using Ionic Framework
 
-A. Extend ASE Lab6 and integrate Cordova plugin ==> PhotoViewer and PhotoLibrary plugins used.
+    A. Extend ASE Lab6 and integrate Cordova plugin ==> PhotoViewer and PhotoLibrary plugins used.
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/9b97531ed49dea891d57c563e5d8f86480fe3995/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(88).png)
 The above picture shows ASE lab7 Ionic application running on a Chrome browser and an android emulator when the application is first launched. (See ASE Lab6 for initial Ionic application implementation)
 
@@ -12,7 +12,7 @@ The above picture shows ASE lab7 Ionic application running on a Chrome browser a
 The above picture shows on the left hand side an open plugins folder with all of the application relevant plugins.  For this app we will use the PhotoViewer and PhotoLibrary plugins. A list of Cordova plugins can be seen @ http://ngcordova.com/docs/plugins/.  
 
 
-B.  App UI and plugin usage
+    B.  App UI and plugin usage
 
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(89).png)
 
