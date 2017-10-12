@@ -32,6 +32,10 @@ The user then can press on the pictures and the PhotoViewer plugin will send the
 
 
         A. Add YSlow plugin to browser and run test.
- 
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(93).png)
+ ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(94).png)
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(95).png)
+
+
 
 
