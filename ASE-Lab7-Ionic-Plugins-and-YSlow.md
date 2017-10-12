@@ -17,4 +17,5 @@ The above picture shows on the left hand side an open plugins folder with all of
     B.  App UI and plugin usage
 
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(89).png)
+The above picture shows the results of the Google Knowledge Search ( 'cats' for the android emulator and 'Kansas City' for the chrome browser) when the user presses the submit button.  
 
