@@ -35,7 +35,7 @@ The user then can press on the pictures and the PhotoViewer plugin will send the
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(93).png)
  ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(94).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(95).png)
-Testing of this ionic application shows a grade of 78 points or "C".  This could be improved by not using a CDN or compressedd gzip files as seen on the first YSlow picture (F score).  
+Testing of this ionic application shows a grade of 78 points or "C".  This could be improved by not using a CDN or compressedd gzip files as seen on the first YSlow picture. Other useful information about the applications html can be inferred using YSlow(picture 2 and 3).  
 
 
 
