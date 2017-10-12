@@ -23,5 +23,7 @@ The user can then press on any of the Google search results(they are coded as bu
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(91).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(92).png)
 The user then can press on the pictures and the PhotoViewer plugin will send the photo to the native viewer. ( Note this only works on the android platform and not the chrome browser.  Cordova plugins are made for mobile OS.) 
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(97).png)
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(98).png)
 
 
