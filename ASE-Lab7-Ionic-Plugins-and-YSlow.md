@@ -19,5 +19,6 @@ The above picture shows on the left hand side an open plugins folder with all of
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(89).png)
 The above picture shows the results of the Google Knowledge Search ( 'cats' for the android emulator and 'Kansas City' for the chrome browser) when the user presses the submit button.  
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(90).png)
+The user can then press on any of the Google search results(they are coded as buttons) and images from PixaBay will be shown on the right column of the page. (note that Pixabay may not have any images of Google results)
 
 
