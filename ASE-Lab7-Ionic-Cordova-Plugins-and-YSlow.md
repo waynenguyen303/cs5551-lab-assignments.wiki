@@ -25,7 +25,7 @@ The user can then press on any of the Google search results(they are coded as bu
 The user then can press on the pictures and the PhotoViewer plugin will send the photo to the native viewer. ( Note this only works on the android platform and not the chrome browser.  Cordova plugins are made for mobile OS.) 
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(97).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(98).png)
-Whenever the user presses the image icons on the home, the photo is saved using the PhotoLibrary plugin.  Images can be viewed by pressing the "Go to Photo Album" button and then images can be swiped left or right to go to the next one.
+ Whenever the user presses the image icons on the home, the photo is saved using the PhotoLibrary plugin.  Images can be viewed by pressing the "Go to Photo Album" button and then images can be swiped left or right to go to the next one.
 
 
 2.  
