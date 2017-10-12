@@ -1,6 +1,7 @@
 ASE Lab7
 
-1. Extension of ASE Lab6 
+1. Integration of Cordova plugins using Ionic Framework
 
 
-       A. Use Cordova plugin ==> PhotoViewer and PhotoLibrary plugins 
+       A. Extend ASE Lab6 and integrate Cordova plugin ==> PhotoViewer and PhotoLibrary plugins used.
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(88).png) 
