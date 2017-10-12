@@ -9,4 +9,8 @@ The above picture shows ASE lab7 Ionic application running on a Chrome browser a
 
 
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(96).png)
-The above picture shows on the left hand side an open plugin folder with all of the application relevant plugins.  For this app we will use the PhotoViewer and PhotoLibrary plugins. A list of Cordova plugins can be seen @ http://ngcordova.com/docs/plugins/.  
+The above picture shows on the left hand side an open plugins folder with all of the application relevant plugins.  For this app we will use the PhotoViewer and PhotoLibrary plugins. A list of Cordova plugins can be seen @ http://ngcordova.com/docs/plugins/.  
+
+
+      B.  App UI and plugin usage
+
