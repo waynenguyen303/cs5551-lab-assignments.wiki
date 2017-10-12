@@ -38,5 +38,5 @@ The user then can press on the pictures and the PhotoViewer plugin will send the
 Testing of this ionic application shows a grade of 78 points or "C".  This could be improved by not using a CDN or compressedd gzip files as seen on the first YSlow picture. Other useful information about the applications html can be inferred using YSlow(picture 2 and 3).  
 
 
-
+Source Code: https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/AdvsoftLab7
 
