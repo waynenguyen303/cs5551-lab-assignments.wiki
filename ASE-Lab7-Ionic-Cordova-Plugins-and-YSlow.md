@@ -31,7 +31,7 @@ The user then can press on the pictures and the PhotoViewer plugin will send the
 2.  YSlow Performance rating of html.
 
 
-    A. Add YSlow plugin to browser and run test.
+        A. Add YSlow plugin to browser and run test.
  
 
 
