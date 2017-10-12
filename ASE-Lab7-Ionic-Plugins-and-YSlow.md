@@ -4,7 +4,8 @@ ASE Lab7
 
        A. Extend ASE Lab6 and integrate Cordova plugin ==> PhotoViewer and PhotoLibrary plugins used.
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/9b97531ed49dea891d57c563e5d8f86480fe3995/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(88).png)
-The above picture shows ASE lab7 Ionic application running on a Chrome browser and an android emulator. (See ASE Lab6 for initial Ionic application implementation)
+The above picture shows ASE lab7 Ionic application running on a Chrome browser and an android emulator when the application is first launched. (See ASE Lab6 for initial Ionic application implementation)
+
 
 
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASE_Lab7%20ScreenShots/Screenshot%20(96).png)
