@@ -14,5 +14,13 @@ To integrate the mashup application, I first got the name and description from t
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(43).png)  
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(42).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(41).png)
+The above 3 pictures shows the responses when the user submits a search in this application.
+
+
+
+Lastly to put all this together, a simple HTML page is implemented where the user can enter a search and pick their language to translate to.  The results shown on the page comes from the back-end service i implemented as mentioned above.
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(39).png) 
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(38).png)
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(40).png)
 
 Source Code:https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/ASELab8
