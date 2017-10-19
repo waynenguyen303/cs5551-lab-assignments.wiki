@@ -9,4 +9,10 @@ The above three pictures shows the json response when the API's URL is directly 
 
 
 
+
+To integrate the mashup application, I first got the name and description from the Google API's Json response.  I then used those key words to get the Json response from the Yandex translator API.  Lastly I also used the name element as the keyword to get the Json response from the Pixabay API.  With all this, Node.js has a web service that we can combine all these responses into our own json format and apply to the web service(back-end).
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(43).png)  
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(42).png)
+![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(41).png)
+
 Source Code:https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/ASELab8
