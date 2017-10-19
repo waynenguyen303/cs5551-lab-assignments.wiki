@@ -23,4 +23,8 @@ Lastly to put all this together, a simple HTML page is implemented where the use
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(38).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab8%20Screenshots/Screenshot%20(40).png)
 
+
+
+Why I chose these API's to integrate is because our main project is about learning a new language thru web/mobile applications.  This can be done thru on-line exercises or in our case a translated chat room.  Learning a new language can be very difficult and cultural/social differences can make this task even harder.  For example we can say soda, pop, cola, soft drink for the same item.  This is where the images can come in handy to re-assure the learner what they say is what they really meant.
+
 Source Code:https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/tree/master/Sources/ASELab8
