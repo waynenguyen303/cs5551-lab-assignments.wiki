@@ -25,6 +25,12 @@ With these images, the camera function works and is displayed to the user.
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab5%20screenshots/Screenshot%20(168).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab5%20screenshots/Screenshot%20(169).png)
 
+
+For these images, the user can select from their gallery and images can be displayed.
+
+
+
+
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab5%20screenshots/Screenshot%20(171).png)
 b: Using Clarifai API, Identify image 
 
