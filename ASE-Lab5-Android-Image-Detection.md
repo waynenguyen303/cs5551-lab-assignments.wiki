@@ -5,6 +5,13 @@ a:Capture image with camera
 
 
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab5%20screenshots/Screenshot%20(165).png)
+
+
+By clicking or tapping on the camera icon, a drop-down menu is observed and the user can pick to take a picture or choose images from their gallery.
+
+
+
+
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab5%20screenshots/Screenshot%20(166).png)
 
 
