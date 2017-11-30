@@ -17,6 +17,11 @@ By clicking or tapping on the camera icon, a drop-down menu is observed and the 
 
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab5%20screenshots/Screenshot%20(167).png)
 
+With these images, the camera function works and is displayed to the user.
+
+
+
+
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab5%20screenshots/Screenshot%20(168).png)
 ![](https://github.com/waynenguyen303/CS5551_WayneNguyen_Labassignments/blob/master/Documents/ASELab5%20screenshots/Screenshot%20(169).png)
 
